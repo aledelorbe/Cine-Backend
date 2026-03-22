@@ -1,8 +1,8 @@
-package com.alejandro.crudKotlin.controllers
+package com.alejandro.cine.controllers
 
-import com.alejandro.crudKotlin.entities.Actor
-import com.alejandro.crudKotlin.services.ActorService
-import com.alejandro.crudKotlin.utils.UtilValidation
+import com.alejandro.cine.entities.Actor
+import com.alejandro.cine.services.ActorService
+import com.alejandro.cine.utils.UtilValidation
 import jakarta.validation.Valid
 import org.springframework.web.bind.annotation.RequestMapping
 import org.springframework.web.bind.annotation.RestController

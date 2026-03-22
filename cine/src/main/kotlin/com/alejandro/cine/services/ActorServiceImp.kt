@@ -1,7 +1,7 @@
-package com.alejandro.crudKotlin.services
+package com.alejandro.cine.services
 
-import com.alejandro.crudKotlin.entities.Actor
-import com.alejandro.crudKotlin.repositories.ActorRepository
+import com.alejandro.cine.entities.Actor
+import com.alejandro.cine.repositories.ActorRepository
 import org.springframework.stereotype.Service
 import org.springframework.transaction.annotation.Transactional
 import java.util.Optional

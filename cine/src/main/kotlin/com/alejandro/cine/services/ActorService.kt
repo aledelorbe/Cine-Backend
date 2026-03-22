@@ -1,6 +1,6 @@
-package com.alejandro.crudKotlin.services
+package com.alejandro.cine.services
 
-import com.alejandro.crudKotlin.entities.Actor
+import com.alejandro.cine.entities.Actor
 import java.util.Optional
 
 interface ActorService {
